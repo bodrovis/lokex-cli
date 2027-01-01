@@ -4,6 +4,7 @@
 ![CI](https://github.com/bodrovis/lokex-cli/actions/workflows/ci.yml/badge.svg)
 [![Code Coverage](https://qlty.sh/gh/bodrovis/projects/lokex-cli/coverage.svg)](https://qlty.sh/gh/bodrovis/projects/lokex-cli)
 [![Maintainability](https://qlty.sh/gh/bodrovis/projects/lokex-cli/maintainability.svg)](https://qlty.sh/gh/bodrovis/projects/lokex-cli)
+[![GitHub Downloads](https://img.shields.io/github/downloads/bodrovis/lokex-cli/total)](https://github.com/bodrovis/lokex-cli/releases)
 
 `lokex-cli` is a focused CLI built specifically for **file exchange with Lokalise** on top of [`lokex`](https://github.com/bodrovis/lokex).
 
